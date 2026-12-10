@@ -1,0 +1,70 @@
+{
+  "relations": [
+    { "key": "parent", "label": "부모님" },
+    { "key": "partner", "label": "연인·배우자" },
+    { "key": "friend", "label": "친구" },
+    { "key": "coworker", "label": "동료·상사" },
+    { "key": "sibling", "label": "형제자매" },
+    { "key": "teacher", "label": "선생님" },
+    { "key": "child", "label": "아이" }
+  ],
+  "genders": [
+    { "key": "any", "label": "상관없음" },
+    { "key": "f", "label": "여성" },
+    { "key": "m", "label": "남성" }
+  ],
+  "ages": [
+    { "key": "10s", "label": "10대" },
+    { "key": "20s", "label": "20대" },
+    { "key": "30s", "label": "30대" },
+    { "key": "40s", "label": "40대" },
+    { "key": "50s", "label": "50대" },
+    { "key": "60s", "label": "60대 이상" }
+  ],
+  "occasions": [
+    { "key": "birthday", "label": "생일" },
+    { "key": "anniversary", "label": "기념일" },
+    { "key": "thanks", "label": "감사 인사" },
+    { "key": "congrats", "label": "합격·승진 축하" },
+    { "key": "housewarming", "label": "집들이" },
+    { "key": "holiday", "label": "명절·연말" },
+    { "key": "cheer", "label": "위로·응원" },
+    { "key": "casual", "label": "그냥, 이유 없이" }
+  ],
+  "interests": [
+    { "key": "cooking", "label": "요리" },
+    { "key": "coffee", "label": "커피·차" },
+    { "key": "fitness", "label": "운동" },
+    { "key": "camping", "label": "캠핑·등산" },
+    { "key": "gaming", "label": "게임" },
+    { "key": "reading", "label": "독서" },
+    { "key": "music", "label": "음악" },
+    { "key": "fashion", "label": "패션" },
+    { "key": "beauty", "label": "뷰티" },
+    { "key": "interior", "label": "인테리어" },
+    { "key": "pet", "label": "반려동물" },
+    { "key": "travel", "label": "여행" },
+    { "key": "drinks", "label": "술" },
+    { "key": "health", "label": "건강" },
+    { "key": "tech", "label": "전자기기" },
+    { "key": "craft", "label": "그림·공예" }
+  ],
+  "styles": [
+    { "key": "practical", "label": "실용적인" },
+    { "key": "sentimental", "label": "감성적인" },
+    { "key": "experience", "label": "경험·체험" },
+    { "key": "consumable", "label": "부담 없는 소모품" }
+  ],
+  "budgets": [
+    { "label": "3만원 이하", "min": 0, "max": 30000 },
+    { "label": "3~5만원", "min": 30000, "max": 50000 },
+    { "label": "5~10만원", "min": 50000, "max": 100000 },
+    { "label": "10~20만원", "min": 100000, "max": 200000 },
+    { "label": "20~50만원", "min": 200000, "max": 500000 }
+  ],
+  "tones": [
+    { "key": "warm", "label": "따뜻하게" },
+    { "key": "plain", "label": "담백하게" },
+    { "key": "fun", "label": "유쾌하게" }
+  ]
+}
