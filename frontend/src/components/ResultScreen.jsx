@@ -73,7 +73,6 @@ export default function ResultScreen({ result, loading, error, isFavorite, onFav
 
       {!loading && !error && result && (
         <>
-          {result.notice && <p className="notice">{result.notice}</p>}
           {items.length > 0 && (
             <div className="unwrap-bar">
               <p>

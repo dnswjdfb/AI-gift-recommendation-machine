@@ -22,7 +22,8 @@ function Wrapping({ index, to, opening, onOpen }) {
       <span className="cover__ribbon cover__ribbon--v" />
       <span className="cover__ribbon cover__ribbon--h" />
       <Bow className="cover__bow" color="var(--bow)" />
-      <span className="cover__tag">
+      {/* 받는 사람 이름이 길면(연인·배우자 등) 태그를 왼쪽으로 당기고 글씨를 줄여 카드 밖으로 나가지 않게 */}
+      <span className={`cover__tag ${to && to.length > 4 ? 'cover__tag--long' : ''}`}>
         <span className="cover__no">No.{index + 1}</span>
         {to && <span className="cover__to">To. {to}</span>}
       </span>
