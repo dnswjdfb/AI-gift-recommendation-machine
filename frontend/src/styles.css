@@ -925,7 +925,17 @@ a {
   font-family: var(--hand);
   font-size: 26px;
   line-height: 1.05;
-  white-space: nowrap;
+}
+/* 카드 오른쪽 끝(14px 여백)을 넘지 않게 — 넘칠 상황이면 잘리지 않고 줄바꿈 */
+.cover__tag {
+  max-width: calc(50% - 22px - 14px);
+}
+.cover__tag--long {
+  left: calc(50% - 8px);
+  max-width: calc(50% + 8px - 14px);
+}
+.cover__tag--long .cover__to {
+  font-size: 23px;
 }
 .cover__hint {
   position: absolute;
